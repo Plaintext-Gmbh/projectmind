@@ -154,7 +154,7 @@ pub fn wrap_text(text: &str, width: usize) -> Vec<String> {
 
 /// Byte offset of the `n`-th char boundary (for slicing a hard-split word).
 fn char_boundary(s: &str, n: usize) -> usize {
-    s.char_indices().nth(n).map_or_else(|| s.len(), |(i, _)| i)
+    s.char_indices().nth(n).map_or(s.len(), |(i, _)| i)
 }
 
 /// Pages under construction: one op list per page. printpdf 0.12 builds a
