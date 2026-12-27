@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.14.3] — 2026-12-27
+
+### Security
+
+- **katex raised to 0.18.10** via a pnpm override (`^0.18.2`), because mermaid still pulls an older line with an open advisory. Formulas in Mermaid diagrams checked in the browser.
+
+### Changed
+
+- Weekly patch run: `cargo update` and `pnpm update` within the declared ranges (#269).
+
+## [0.14.2] — 2026-12-22
+
 ### Security
 
 - **Dev-only dependency alerts:** `vitest` / `@vitest/ui` 4.1.11 → 4.1.12 (`@vitest/mocker`, alerts #70/#76). `minimatch` 10.2.6 → 11.0.8 via a pnpm override (alert #93). eslint 10.14 and typescript-eslint 8.72 still declare `minimatch ^10`, so no upstream bump closes it. eslint runs clean on 11.
